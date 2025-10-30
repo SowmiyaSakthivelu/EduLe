@@ -1,0 +1,1109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-wrap: pretty;
+    /* border: 1px solid red; */
+}
+
+:root {
+    --primaryColor: #198754;
+    --secondaryColor: #9ad5a2;
+    --tertiaryColor: #6c757d;
+    --darkColor: #212529;
+    --lightColor: #ffff;
+    --fourthColor: #000000;
+    --regularFont: 1.6rem;
+    --headingFont: 2.5rem;
+    --ffPrimary: "Nunito Sans", sans-serif;
+    --ffSecondary: "Open Sans", sans-serif;
+
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: var(--ffPrimary);
+    color: var(--darkColor);
+    font-size: var(--regularFont);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    font-optical-sizing: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h6,
+p {
+    text-wrap: balance;
+}
+
+input,
+textarea,
+button {
+    font-family: inherit;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* :::::SCROLL BAR CODE S T A R T S::::: */
+
+/* Width and height of the scrollbar */
+::-webkit-scrollbar {
+    width: 1.5rem;
+    /* Vertical scrollbar */
+    height: 10px;
+    /* Horizontal scrollbar */
+}
+
+/* Track (background of the scrollbar) */
+::-webkit-scrollbar-track {
+    background: #e3e4e6;
+    border-radius: 5px;
+}
+
+/* Scrollbar thumb (the draggable part) */
+::-webkit-scrollbar-thumb {
+    background: #cececf;
+    /* border-radius: 5px; */
+}
+
+/* On hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #b9b9ba;
+}
+
+/* :::::SCROLL BAR CODE E N D S::::: */
+
+/* project standard classes Starts */
+
+.componentSpacing {
+    padding: 3rem 0rem;
+    /* Breathing Space Between Components */
+}
+
+.screenSize {
+    max-width: 1200px;
+    /* Device Screen Size */
+    margin: auto;
+    /* Left and right Center */
+}
+
+.grid-1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0rem 2rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0rem 2rem;
+    /* column-gap: 1rem; */
+    /* row-gap: 1rem; */
+    gap: 1rem;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /* column-gap: 1rem; */
+    /* row-gap: 1rem; */
+    gap: 1rem;
+    padding: 0rem 2rem;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* column-gap: 1rem; */
+    /* row-gap: 1rem; */
+    gap: 1rem;
+    padding: 0rem 2rem;
+}
+
+.dflex {
+    display: flex;
+    /* without this wont work */
+    align-items: center;
+    /* top & bottom Alignment */
+    justify-content: center;
+    /* left & right Alignment */
+}
+
+.dflex-col {
+    display: flex;
+    flex-direction: column;
+    /* makes top to bottom align */
+    align-items: center;
+    /* Behaves like a justify-content */
+    justify-content: center;
+    /* Behaves like a align-items */
+    text-align: center;
+}
+
+/* project standard classes Ends */
+/* :::PARENT CONTAINER Code Starts here::: */
+
+header {
+    /* background-color: #13c6bd; */
+    width: 100%;
+    /* Full Screensize */
+    height: auto;
+    /* content Height */
+}
+
+main {
+    /* background-color: #ffbf00; */
+    width: 100%;
+    height: auto;
+}
+
+footer {
+    /* background-color: #89f357; */
+    width: 100%;
+    height: auto;
+}
+
+button {
+    background-color: var(--primaryColor);
+    font-family: var(--ffPrimary);
+    color: var(--lightColor);
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 0.8;
+    cursor: pointer;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 1rem 2rem;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: var(--darkColor);
+    color: var(--lightColor);
+    transition: background-color 0.2s ease;
+}
+
+header {
+
+    width: 100%;
+    height: auto;
+}
+
+main {
+
+    width: 100%;
+    height: auto;
+}
+
+footer {
+
+    width: 100%;
+    height: auto;
+}
+
+.navBar {
+    padding: 3rem 5rem;
+}
+
+.navBarContainer {
+    max-width: 1200px;
+    margin: auto;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.navBarBody {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 1rem;
+}
+
+.navBarBoxone {
+    width: 100%;
+    height: auto;
+}
+
+.navBarBoxone h1 {
+    font-family: var(--ffPrimary);
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--fourthColor);
+}
+
+.navBarBoxone h1 span {
+    color: var(--primaryColor);
+}
+
+.navBarBlocktwo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navBarBoxtwo ul {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.navBarBoxtwo ul li a {
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    color: var(--tertiaryColor);
+    font-weight: 400;
+    margin-right: 2.5rem;
+}
+
+.navBarBoxthree {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.navBarBoxthree button {
+    margin-right: 1rem;
+}
+
+.heroSection {
+    padding: 0rem 10rem;
+    background-color: #f5fff8
+}
+
+.heroSectionBody {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 5rem 0rem;
+}
+
+.heroSectionBoxone {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+.hero-sub{
+    color: var(--primaryColor);
+}
+.heroSectionBoxone h2 span {
+    color: var(--primaryColor);
+    font-weight: 600;
+}
+
+.heroSectionBoxone h2 {
+    font-family: var(--ffPrimary);
+    font-size: 4rem;
+    font-weight: 800;
+    color: var(--fourthColor);
+    line-height: 1.3;
+}
+
+.heroSectionBoxone p {
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--tertiaryColor);
+    margin: 2rem 0rem;
+}
+
+.heroSectionBoxone button {
+    padding: 1.5rem;
+}
+
+.heroSectionBoxtwo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heroSectionBoxtwo figure img {
+    width: auto;
+    height: 36rem;
+}
+
+.allCourses {
+    padding: 3rem 8rem;
+}
+
+.allCoursesContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.allCoursesBodyone {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 2rem 0rem;
+
+}
+
+.allCoursesBoxone h3 {
+    font-family: var(--ffPrimary);
+    font-size: 3.2rem;
+    font-weight: 600;
+    color: var(--darkColor);
+}
+
+.allCoursesBoxone h3 span {
+    color: #0fab17;
+}
+.allCoursesBoxtwo{
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+.searchBox {
+    display: flex;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.searchBox input {
+    padding: 1rem 1.5rem;
+    border: none;
+    outline: none;
+    font-size: 1.6rem;
+
+}
+
+.searchBox button {
+    background-color: var(--secondaryColor);
+    border: none;
+    padding: 1rem 1.5rem;
+
+}
+
+.allCoursesBodytwo {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 3rem 0rem;
+    background-color: var(--secondaryColor);
+    border-radius: 5px;
+}
+
+.allCoursesBoxthree {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.allCoursesBoxthree button{
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--fourthColor);
+    margin-right: 8rem;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: var(--lightColor);
+    padding: 1rem;
+}
+.allCoursesBoxthree button:hover {
+    background-color: var(--darkColor);
+    color: var(--lightColor);
+    transition: background-color 0.2s ease;
+}
+
+.allCoursesBodythree {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 5rem 0rem;
+    gap: 5rem;
+}
+.allCoursesBox{
+    height: 100%;
+    width: 100%;
+}
+.allCoursesCardHeader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.allCoursesCardHeader figure img {
+    border-radius: 10px;
+    width: 30rem;
+    height: 20rem;
+
+}
+
+.allCoursesCardMain {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.allCoursesCardMain h3{
+    text-align: center;
+}
+
+.avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 0rem;
+}
+
+.avatar figure img {
+    width: auto;
+    height: 4.8rem;
+}
+
+.avatar h4 {
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--fourthColor);
+    margin: 0rem 2rem;
+}
+
+.allCoursesCardMain h3 {
+    font-family: var(--ffPrimary);
+    font-size: 2rem;
+    font-weight: 500;
+    color: var(--fourthColor);
+}
+
+.duration {
+    display: flex;
+    gap: 5rem;
+    padding: 1rem 0rem;
+
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon i {
+    color: var(--primaryColor);
+    margin-right: 1rem;
+}
+
+.icon p {
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--darkColor);
+}
+
+.rating {
+    display: flex;
+    background-color: var(--secondaryColor);
+    padding: 1rem 3rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.rating p {
+    font-size: 1.8rem;
+    font-family: var(--ffPrimary);
+    color: var(--darkColor);
+    font-weight: 400;
+    margin-right: 1rem;
+}
+
+.rating i {
+    color: rgb(255, 217, 0);
+}
+
+.otherCourses {
+    padding: 3rem 10rem;
+}
+
+.otherCoursesContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.otherCoursesBodyone {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.otherCoursesBoxone {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.otherCoursesBoxone h3 {
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--primaryColor);
+    border: 1px solid #198754;
+    border-radius: 5px;
+    padding: 1rem;
+}
+
+.otherCoursesBodytwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--secondaryColor);
+    padding: 3rem 2rem;
+    border-radius: 10px;
+}
+
+.otherCoursesBoxtwo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.otherCoursesBoxtwo p {
+    font-family: var(--ffPrimary);
+    font-size: 2.8rem;
+    color: var(--fourthColor);
+    font-weight: 600;
+}
+
+.otherCoursesBoxtwo p span {
+    font-size: 1.6rem;
+    color: #0fab17;
+}
+
+.otherCoursesBoxthree {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+/* ::::Pages :::: */
+
+.aboutUs {
+    padding: 3rem 8rem 0rem;
+
+}
+
+.aboutUsContainer {
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+.aboutUsBody {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.aboutUsBox {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.aboutUsBox h2 {
+    font-family: var(--ffPrimary);
+    font-size: 2.5rem;
+    color: var(--fourthColor);
+    font-weight: 700;
+}
+
+.aboutUsBox h2 span {
+    color: var(--primaryColor);
+}
+
+.aboutUsBox p {
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--fourthColor);
+    margin-bottom: 1rem;
+    margin-top: 0rem;
+}
+
+.weOffer {
+    padding: 2rem 8rem;
+    background-color:#caffd1;
+}
+
+.weOfferContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.weOfferBody {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.weOfferBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+.weOfferBox h2 {
+    font-family: var(--ffPrimary);
+    font-size: 2.5rem;
+    color: var(--fourthColor);
+    font-weight: 700;
+}
+
+.weOfferBox h2 span {
+    color: var(--primaryColor);
+}
+
+.weOfferBox ul {
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--fourthColor);
+    margin-left: 1rem;
+}
+.weOfferBox ul li{
+    margin: 1rem 0rem;
+}
+.weOfferBox ul li i{
+    color: var(--primaryColor);
+margin-right: 0.8rem;
+}
+.faq{
+    padding: 2rem 8rem; 
+}
+.faqContainer{
+    max-width: 1200px;
+    margin: auto;
+}
+.faqBody{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.faqBlock{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: start;
+}
+.faqBox h2{
+    font-family: var(--ffPrimary);
+    font-size: 2.5rem;
+    color: var(--fourthColor);
+    font-weight: 700;
+}
+.faqBox ol{
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--fourthColor);
+    margin-left: 2.5rem;
+}
+.faqBox ol li{
+    list-style: numeric;
+  margin:1rem 0rem ;
+}
+
+/* :::::: Blog :::::: */
+.news{
+    padding: 2rem 8rem;
+    background-color:#caffd1;
+}
+.newsContainer{
+    max-width: 1200px;
+    margin: auto;
+}
+.newsBody{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.newsBlock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.newsBox h2{
+    font-family: var(--ffPrimary);
+    font-size: 2.5rem;
+    color: var(--fourthColor);
+    font-weight: 700;
+}
+.newsBox h2 span{
+    color: var(--primaryColor);
+}
+.newsBox p{
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--fourthColor);
+    margin: 1rem 0rem;
+}
+
+/* :::::: Contact :::::: */
+.contact{
+    padding: 0rem 10rem;
+}
+.contactContainer{
+    max-width: 1200px;
+    margin: auto;
+}
+.contactBodyone{
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 3rem;
+  
+}
+.contactBlockone{
+    display: flex;
+    justify-content: start;
+    align-items:center;
+}
+.contactBoxone p{
+font-family:var(--ffPrimary);
+font-size: 2rem;
+font-weight: 600;
+color:var(--primaryColor);
+}
+.contactBodytwo{
+    display: grid;
+    grid-template-columns: 1fr 1fr
+}
+.contactBlocktwo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+.contactBoxtwo h3{
+    font-family: var(--ffPrimary);
+    font-size: 2.5rem;
+    color: var(--fourthColor);
+    font-weight: 700;
+}
+.contactBoxtwo p{
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--fourthColor);
+    margin: 1rem 0rem;
+
+}
+.contactBoxtwo p i{
+    color: var(--primaryColor);
+    margin-right: 1rem;
+}
+.contactBlockthree{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+.contactBoxthree h3{
+    font-family: var(--ffPrimary);
+    font-size: 2.5rem;
+    color: var(--fourthColor);
+    font-weight: 700;
+}
+.contactBoxthree p{
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--fourthColor);
+    margin: 1rem 0rem;
+    margin-left: 3rem;
+
+}
+.contactBoxthree h3 i{
+    color: var(--primaryColor);
+    margin-right: 1rem;
+}
+
+
+/* ::::: RESPONSIVE DESIGN DEVICE SIZES ::::: */
+
+/* for Responsive Target the ROW Code (display:grid) */
+.navBarBoxtwo #iconToggle{
+    cursor: pointer;
+    display: none;
+}
+.navBarBoxtwo .hamburgerIcon{
+    color: #002239;
+    font-size: 2.5rem;
+    border: 1.5px solid #002239;
+    padding: 0.25rem 1.7rem 0.1rem;
+    border-radius: 0.27rem;
+    display: none;
+}
+
+
+/* Small devices (landscape phones, upto 576px and below) */
+/* @media (width <=576px) */
+@media (max-width: 576px) {
+
+    .grid-1,
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+        padding: 0rem 1rem;
+    }
+    .navBar{
+        padding: 2rem;
+    }
+    .navBarBoxtwo .hamburgerIcon{
+        display: block;
+        position: absolute;
+        top: 3rem;
+        right: 3rem;
+        cursor: pointer;
+    }
+    .navLinks{
+        flex-direction: column;
+    }
+    #iconToggle:checked ~.navLinks{
+        display: flex;
+    }
+    .navLinks li{
+        padding: 2rem 0rem 0rem;
+    }
+    .navBarBoxtwo ul li a{
+        margin: 0rem;
+    }
+    .navBarBoxtwo ul {
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        display: none;
+    }
+    
+    .navBarBoxthree button{
+        display: none;
+    }
+    .heroSection {
+        padding: 3rem;
+    }
+    .heroSectionBody {
+        display: grid;
+        grid-template-columns: 1fr ;
+        padding: 3rem 0rem;
+    }
+    .heroSectionBoxtwo figure img{
+        margin-top: 5rem;
+    }
+    .allCourses {
+        padding: 3rem ;
+    }
+    .allCoursesBodyone {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 2rem 0rem;
+    }
+    .allCoursesBodytwo{
+        padding: 1rem 2rem;
+    }
+    .allCoursesBoxtwo{
+        display: flex;
+        justify-content: start;
+    }
+    .allCoursesBoxthree {
+        display: flex;
+        flex-direction: column;
+    }
+    .allCoursesBoxthree button {
+        margin: 1rem ;
+        width: 100%;
+    }
+    .allCoursesBodythree {
+        display: grid;
+        grid-template-columns: 1fr ;
+        padding: 5rem 0rem;
+        gap: 5rem;
+    }
+    .otherCourses {
+        padding: 3rem ;
+    }
+    .otherCoursesBodytwo {
+        display: grid;
+        grid-template-columns: 1fr ;
+    }
+    .otherCoursesBoxthree {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .otherCoursesBoxthree button{
+        margin-top: 2rem;
+    }
+    .allCoursesCardMain h3{
+        text-align: center;
+    }
+    .aboutUs {
+        padding: 3rem 2rem 0rem;
+    
+    }
+    .faq{
+        padding: 2rem; 
+    }
+    .weOffer {
+        padding: 2rem;
+    }
+    .news{
+        padding: 3rem ;
+ 
+    }
+    .contact{
+        padding: 0rem 2rem;
+    }
+    .contactBodyone{
+        padding: 2rem;
+    }
+    .contactBodytwo{
+        display: grid;
+        grid-template-columns: 1fr
+    }
+}
+
+/* Medium devices (tablets, upto 768px and above) */
+/* @media (width >=577px) and (width <=768px) */
+@media (min-width: 577px) and (max-width: 768px) {
+    /* write code here */
+}
+
+/* Large devices (Laptops, upto 992px and above) */
+/* @media (width >=769px) and (width <=992px) */
+@media (min-width: 769px) and (max-width: 992px) {
+    /* write code here */
+    .navBar{
+        padding: 2rem;
+    }
+    .navBarBoxtwo .hamburgerIcon{
+        display: block;
+        position: absolute;
+        top: 3rem;
+        right: 4rem;
+        cursor: pointer;
+    }
+    .navLinks{
+        flex-direction: column;
+    }
+    #iconToggle:checked ~.navLinks{
+        display: flex;
+    }
+    .navLinks li{
+        padding: 2rem 0rem 0rem;
+    }
+    .navBarBoxtwo ul li a{
+        margin: 0rem;
+    }
+    .navBarBoxtwo ul {
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        display: none;
+    }
+    
+    .navBarBoxthree button{
+        display: none;
+    }
+    .heroSection {
+        padding: 3rem;
+    }
+    .heroSectionBody {
+        display: grid;
+        grid-template-columns: 1fr ;
+        padding: 3rem 0rem;
+    }
+    .heroSectionBoxtwo figure img{
+        margin-top: 5rem;
+    }
+    .allCourses {
+        padding: 3rem ;
+    }
+    .allCoursesBodyone {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 2rem 0rem;
+    }
+    .allCoursesBoxtwo{
+        display: flex;
+        justify-content: start;
+    }
+    .allCoursesBoxthree button {
+        margin: 1rem;
+
+    }
+    .allCoursesBodythree {
+        display: grid;
+        grid-template-columns: 1fr 1fr ;
+        gap: 5rem;
+    }
+    .otherCourses {
+        padding: 3rem ;
+    }
+    .otherCoursesBodytwo {
+        display: grid;
+        grid-template-columns: 1fr  1fr;
+    }
+    .allCoursesCardMain h3{
+        text-align: center;
+    }
+    .aboutUs {
+        padding: 3rem;
+    
+    }
+    .faq{
+        padding: 3rem; 
+    }
+    .weOffer {
+        padding: 3rem;
+    }
+    .news{
+        padding: 3rem ;
+ 
+    }
+    .contact{
+        padding: 0rem 2rem;
+    }
+    .contactBodyone{
+        padding: 2.5rem;
+    }
+    .contactBodytwo{
+        display: grid;
+        grid-template-columns: 1fr
+    }
+    .contactBoxthree{
+        margin-top: 1rem;
+    }
+}
+
+/* X-Large devices (large desktops, upto 1200px and above) */
+/* @media (width >=993px) and (width <=1200px) */
+@media (min-width: 993px) and (max-width: 1200px) {
+    /* write code here */
+}
+
+/* XX-Large devices (larger desktops, upto 1400px and above) */
+/* @media (width >=1200px) */
+@media (min-width: 1201px) {
+    /* write code here */
+}
